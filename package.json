@@ -49,7 +49,7 @@
     "url": "git+https://github.com/hashgraph-online/skill-publish.git"
   },
   "license": "Apache-2.0",
-  "author": "Hashgraph Online <hello@hashgraphonline.com>",
+  "author": "Hashgraph Online <support@hol.org>",
   "engines": {
     "node": ">=20"
   },
